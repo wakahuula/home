@@ -3,47 +3,159 @@
 
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="description" content="Personal website of kosta.lol" />
   <meta name="author" content="kosta.lol" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <!-- Chrome -->
-  <meta name="theme-color" content="#3d72d0" />
+  <meta name="theme-color" content="#446ccf" />
   <!-- iOS Safari -->
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 
   <title>kosta.lol</title>
 
+  <link rel="preload" href="./fonts/BricolageGrotesque-Bold.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./fonts/Figtree-Medium.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="styles.css" />
-  <link rel="icon" type="image/jpg" href="./assets/pic.jpg">
+  <link rel="icon" type="image/jpeg" href="./assets/pic.jpg" />
 </head>
 
-<body>
+<body class="home">
   <main>
-    <span class="intro">Hi, I'm Kosta!</span>
-    <div class="infos">
-      <span>👉 Software Engineer from Stuttgart, Germany</span>
-      <span>👉 10+ yrs with Kotlin, Java and JavaScript</span>
+    <img class="portrait" src="./assets/portrait.webp" alt="Kosta smiling, in a black shirt" width="1600" height="1386" />
+    <div class="hero">
+      <h1 class="intro">Hi, I'm Kosta!</h1>
+      <div class="infos">
+        <span><span aria-hidden="true">👉</span> Software Engineer from Stuttgart, Germany</span>
+        <span><span aria-hidden="true">👉</span> At intellior since 2014, frontend and AI</span>
+        <span><span aria-hidden="true">👉</span> These days I mostly build with AI agents</span>
+      </div>
+      <div class="links">
+        <section>
+          <h2>Socials</h2>
+          <div class="btns">
+            <a href="https://bsky.app/profile/did:plc:5g32vtnbky72tjbhnhheqin2" target="_blank" rel="me noopener">Bluesky</a>
+            <a href="https://wetdry.world/@wakahuula" target="_blank" rel="me noopener">Fediverse</a>
+            <a href="https://github.com/wakahuula" target="_blank" rel="me noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/kostastoupas/" target="_blank" rel="me noopener">LinkedIn</a>
+          </div>
+        </section>
+        <section>
+          <h2><a class="text-link" href="https://fediring.net/">Fediring</a></h2>
+          <div class="btns">
+            <a href="https://fediring.net/previous?host=kosta.lol" aria-label="◄ Previous site in the Fediring"><svg viewBox="0 0 10 10" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M9 0v10L1 5z" /></svg></a>
+            <a href="https://fediring.net/random" aria-label="RANDOM site in the Fediring">RANDOM</a>
+            <a href="https://fediring.net/next?host=kosta.lol" aria-label="► Next site in the Fediring"><svg viewBox="0 0 10 10" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M1 0v10l8-5z" /></svg></a>
+          </div>
+        </section>
+      </div>
     </div>
-    <section>
-      <span>Socials</span>
-      <div class="btns">
-        <a href="https://bsky.app/profile/did:plc:5g32vtnbky72tjbhnhheqin2" target="_blank" rel="me">Bluesky</a>
-        <a href="https://wetdry.world/@wakahuula" target="_blank" rel="me">Fediverse</a>
-        <a href="https://github.com/wakahuula" target="_blank" rel="me">GitHub</a>
-      </div>
-    </section>
-    <section>
-      <a href="https://fediring.net/">Fediring</a>
-      <div class="btns">
-        <a href="https://fediring.net/previous?host=kosta.lol">◄</a>
-        <a href="https://fediring.net/random">RANDOM</a>
-        <a href="https://fediring.net/next?host=kosta.lol">►</a>
-      </div>
+    <section class="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title" class="visually-hidden">Projects</h2>
+      <ul class="blades">
+        <li style="--shift: -0.18">
+          <a class="blade" href="https://wakahuula.github.io/overload-site/" target="_blank" rel="noopener">
+            <img src="./assets/projects/overload.webp" alt="" width="720" height="450" data-preview="./assets/projects/overload-anim.webp" />
+            <span class="blade-name">Overload</span>
+            <span class="blade-info">
+              <span class="blade-title" aria-hidden="true">Overload</span>
+              <span class="blade-action">Open site</span>
+              <span class="blade-text">Strength training tracker for Android. Works offline, needs no account.</span>
+            </span>
+          </a>
+        </li>
+        <li style="--shift: -0.2">
+          <a class="blade" href="https://colorstash.kosta.lol/" target="_blank" rel="noopener">
+            <img src="./assets/projects/colorstash.webp" alt="" width="720" height="450" data-preview="./assets/projects/colorstash-anim.webp" />
+            <span class="blade-name">Color Stash</span>
+            <span class="blade-info">
+              <span class="blade-title" aria-hidden="true">Color Stash</span>
+              <span class="blade-action">Open app</span>
+              <span class="blade-text">Hex color tool: contrast, shades, harmonies and a stash in your browser.</span>
+            </span>
+          </a>
+        </li>
+        <li style="--shift: 0.2">
+          <a class="blade" href="https://wakahuula.github.io/streetpass-bluesky/" target="_blank" rel="noopener">
+            <img src="./assets/projects/streetpass.webp" alt="" width="720" height="450" data-preview="./assets/projects/streetpass-anim.webp" />
+            <span class="blade-name">StreetPass</span>
+            <span class="blade-info">
+              <span class="blade-title" aria-hidden="true">StreetPass</span>
+              <span class="blade-action">Open site</span>
+              <span class="blade-text">Browser extension that finds the Bluesky accounts behind the sites you visit.</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="blade" href="https://voidshift-umber.vercel.app/" target="_blank" rel="noopener">
+            <img src="./assets/projects/voidshift.webp" alt="" width="720" height="450" data-preview="./assets/projects/voidshift-anim.webp" />
+            <span class="blade-name">voidshift</span>
+            <span class="blade-info">
+              <span class="blade-title" aria-hidden="true">voidshift</span>
+              <span class="blade-action">Boot it</span>
+              <span class="blade-text">A cyberpunk operating system that boots in your browser.</span>
+            </span>
+          </a>
+        </li>
+        <li style="--shift: -0.18">
+          <a class="blade" href="https://github.com/wakahuula/xkcdViewer" target="_blank" rel="noopener">
+            <img src="./assets/projects/xkcdviewer.webp" alt="" width="720" height="450" data-preview="./assets/projects/xkcdviewer-anim.webp" />
+            <span class="blade-name">xkcdViewer</span>
+            <span class="blade-info">
+              <span class="blade-title" aria-hidden="true">xkcdViewer</span>
+              <span class="blade-action">View on GitHub</span>
+              <span class="blade-text">Android app for reading xkcd comics, written in Kotlin Multiplatform.</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="blade" href="https://soundboard.kosta.lol" target="_blank" rel="noopener">
+            <img src="./assets/projects/soundboard.webp" alt="" width="720" height="450" data-preview="./assets/projects/soundboard-anim.webp" />
+            <span class="blade-name">Soundboard</span>
+            <span class="blade-info">
+              <span class="blade-title" aria-hidden="true">Soundboard</span>
+              <span class="blade-action">Open app</span>
+              <span class="blade-text">98 meme sounds. Tap a button, it plays.</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <button class="blade" type="button">
+            <img src="./assets/projects/avatar-studio.webp" alt="" width="720" height="450" data-preview="./assets/projects/avatar-studio-anim.webp" />
+            <span class="blade-name">Avatar Studio</span>
+            <span class="blade-info">
+              <span class="blade-title" aria-hidden="true">Avatar Studio</span>
+              <span class="blade-action is-private">Private project</span>
+              <span class="blade-text">A 3D figure that demonstrates strength exercises, built with Three.js.</span>
+            </span>
+          </button>
+        </li>
+        <li style="--shift: -0.18">
+          <button class="blade" type="button">
+            <img src="./assets/projects/inbox.webp" alt="" width="720" height="450" data-preview="./assets/projects/inbox-anim.webp" />
+            <span class="blade-name">Inbox</span>
+            <span class="blade-info">
+              <span class="blade-title" aria-hidden="true">Inbox</span>
+              <span class="blade-action is-private">Private project</span>
+              <span class="blade-text">Google Inbox for tasks, events and purchases, without the mail.</span>
+            </span>
+          </button>
+        </li>
+        <li style="--shift: -0.14">
+          <button class="blade" type="button">
+            <img src="./assets/projects/knots.svg" alt="" width="720" height="450" />
+            <span class="blade-name">knots</span>
+            <span class="blade-info">
+              <span class="blade-title" aria-hidden="true">knots</span>
+              <span class="blade-action is-private">Private project</span>
+              <span class="blade-text">Diagram editor for teams. Early days, so this is only a sketch.</span>
+            </span>
+          </button>
+        </li>
+      </ul>
     </section>
   </main>
-  <script src="./oneko.js"></script>
+  <script src="./blades.js"></script>
 </body>
 
 </html>
