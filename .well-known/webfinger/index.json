@@ -1,24 +1,24 @@
 {
-    "subject": "acct:wakahuula@mstdn.social",
+    "subject": "acct:wakahuula@wetdry.world",
     "aliases": [
-        "https://mstdn.social/@wakahuula",
-        "https://mstdn.social/users/wakahuula",
-        "wakahuula@mstdn.social"
+        "https://wetdry.world/@wakahuula",
+        "https://wetdry.world/users/wakahuula",
+        "wakahuula@wetdry.world"
     ],
     "links": [
         {
             "rel": "http://webfinger.net/rel/profile-page",
             "type": "text/html",
-            "href": "https://mstdn.social/@wakahuula"
+            "href": "https://wetdry.world/@wakahuula"
         },
         {
             "rel": "self",
             "type": "application/activity+json",
-            "href": "https://mstdn.social/users/wakahuula"
+            "href": "https://wetdry.world/users/wakahuula"
         },
         {
             "rel": "http://ostatus.org/schema/1.0/subscribe",
-            "template": "https://mstdn.social/authorize_interaction?uri={uri}"
+            "template": "https://wetdry.world/authorize_interaction?uri={uri}"
         }
     ]
 }
