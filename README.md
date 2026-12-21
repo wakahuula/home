@@ -42,7 +42,9 @@ Check these by hand, on the homepage and `/404.html`:
 - `CNAME`: GitHub Pages custom domain, `kosta.lol`.
 - `.domains`: domain list containing `kosta.lol` and `www.kosta.lol`.
 - `.well-known/webfinger/index.json`: points `kosta.lol` to the Fediverse
-  account `wakahuula@mstdn.social`. Only change it when that account changes.
+  account `wakahuula@wetdry.world`. Only change it when that account changes.
+- `.nojekyll`: turns off Jekyll on GitHub Pages, which would otherwise leave out
+  `.well-known`.
 - `assets/pic.jpg`: favicon.
 
 The pages have to be served from the domain root. DNS and the GitHub Pages

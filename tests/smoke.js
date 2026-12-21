@@ -124,6 +124,15 @@ window.smokeDone = (async function runTests() {
     })
   );
 
+  await test("WebFinger points to the linked Fediverse account", () =>
+    withPage("/", 1280, 720, async (doc) => {
+      const response = await fetch("/.well-known/webfinger/index.json");
+      const { links } = await response.json();
+      const profile = links.find((link) => link.rel.endsWith("/profile-page")).href;
+      assert(doc.querySelector(`a[href="${profile}"]`), `${profile} is not linked on the homepage`);
+    })
+  );
+
   await test("Blade images exist", () =>
     withPage("/", 1280, 720, async (doc) => {
       for (const img of doc.querySelectorAll(".blade img, .portrait")) {
