@@ -190,7 +190,7 @@ section {
   z-index: -1;
   top: 0;
   left: 0;
-  width: 50%;
+  width: 45%;
   height: calc(100vh - var(--blade-height));
   height: calc(100svh - var(--blade-height));
   /* The face is centered in the image file, so it stays centered here. */
