@@ -36,7 +36,7 @@ Check these by hand, on the homepage and `/404.html`:
 - `assets/portrait.webp`: grayscale portrait. `styles.css` tints it blue.
 - `styles.css`: styles for the homepage and the 404 page.
 - `fonts/`: Bricolage Grotesque for headings and Figtree for text, the same
-  files as in the Overload website, with their licenses.
+  files as in the Páme website, with their licenses.
 - `404.html`: GitHub Pages error page. Its stylesheet, fonts and home link
   use root-relative paths, so they also work for nested missing URLs.
 - `CNAME`: GitHub Pages custom domain, `kosta.lol`.
